@@ -68,7 +68,7 @@ If your fork keeps contracts in a different directory, update the tree to match 
 Install dependencies and compile the contracts:
 
 ```bash
-git clone [https://github.com/Obi1Web3/lordship-stREALMS.git](https://github.com/Obi1Web3/lordship-stREALMS.git)
+git clone https://github.com/Obi1Web3/lordship-stREALMS.git
 cd lordship-stREALMS
 npm install
 npx hardhat compile
